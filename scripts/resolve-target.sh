@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 #
 # Resuelve el nombre de una presentación o taller a su ruta absoluta,
-# buscando en presentaciones/ y talleres/. Si el mismo nombre existe en
-# ambas carpetas, exige desambiguar con -t/--type.
+# buscando en presentaciones/ y talleres/. Con --slidev solo se consideran
+# proyectos con slidev/slides.md. Si hay dos coincidencias, se requiere -t/--type.
 #
 # Uso:
-#   ./scripts/resolve-target.sh <nombre> [-t|--type presentation|taller]
+#   ./scripts/resolve-target.sh <nombre> [--slidev] [-t|--type presentation|taller]
 #
 # Imprime la ruta absoluta resuelta en stdout. Cualquier mensaje informativo
 # o de error va a stderr, para poder hacer `dir=$(resolve-target.sh ...)`.
@@ -17,15 +17,20 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 usage() {
   cat >&2 <<EOF
-Uso: $(basename "$0") <nombre> [-t|--type presentation|taller]
+Uso: $(basename "$0") <nombre> [--slidev] [-t|--type presentation|taller]
 EOF
   exit 1
 }
 
 NAME=""
 TYPE=""
+SLIDEV_ONLY=0
 while [[ $# -gt 0 ]]; do
   case "$1" in
+    --slidev)
+      SLIDEV_ONLY=1
+      shift
+      ;;
     -t|--type)
       [[ $# -ge 2 ]] || usage
       TYPE="$2"
@@ -69,28 +74,43 @@ TYPE="$(normalize_type "$TYPE")"
 
 PRES_PATH="$REPO_ROOT/presentaciones/$NAME"
 TALLER_PATH="$REPO_ROOT/talleres/$NAME"
-PRES_EXISTS=0; [[ -d "$PRES_PATH" ]] && PRES_EXISTS=1
-TALLER_EXISTS=0; [[ -d "$TALLER_PATH" ]] && TALLER_EXISTS=1
+matches_target() {
+  if [[ "$SLIDEV_ONLY" -eq 1 ]]; then
+    [[ -f "$1/slidev/slides.md" ]]
+  else
+    [[ -d "$1" ]]
+  fi
+}
+
+PRES_EXISTS=0; matches_target "$PRES_PATH" && PRES_EXISTS=1
+TALLER_EXISTS=0; matches_target "$TALLER_PATH" && TALLER_EXISTS=1
+
+SOURCE_LABEL=""
+[[ "$SLIDEV_ONLY" -eq 1 ]] && SOURCE_LABEL=" con Slidev"
 
 if [[ -n "$TYPE" ]]; then
   if [[ "$TYPE" == "presentation" ]]; then
-    [[ "$PRES_EXISTS" -eq 1 ]] || { echo "Error: no existe la presentación '$NAME' en presentaciones/." >&2; exit 1; }
+    [[ "$PRES_EXISTS" -eq 1 ]] || { echo "Error: no existe la presentación '$NAME'$SOURCE_LABEL en presentaciones/." >&2; exit 1; }
     echo "$PRES_PATH"
   else
-    [[ "$TALLER_EXISTS" -eq 1 ]] || { echo "Error: no existe el taller '$NAME' en talleres/." >&2; exit 1; }
+    [[ "$TALLER_EXISTS" -eq 1 ]] || { echo "Error: no existe el taller '$NAME'$SOURCE_LABEL en talleres/." >&2; exit 1; }
     echo "$TALLER_PATH"
   fi
   exit 0
 fi
 
 if [[ "$PRES_EXISTS" -eq 1 && "$TALLER_EXISTS" -eq 1 ]]; then
-  echo "Error: '$NAME' existe tanto en presentaciones/ como en talleres/. Especifica -t/--type presentation|taller." >&2
+  if [[ "$SLIDEV_ONLY" -eq 1 ]]; then
+    echo "Error: '$NAME' tiene entradas Slidev en presentaciones/ y talleres/. Indica la ruta a slidev/slides.md." >&2
+  else
+    echo "Error: '$NAME' existe tanto en presentaciones/ como en talleres/. Especifica -t/--type presentation|taller." >&2
+  fi
   exit 1
 elif [[ "$PRES_EXISTS" -eq 1 ]]; then
   echo "$PRES_PATH"
 elif [[ "$TALLER_EXISTS" -eq 1 ]]; then
   echo "$TALLER_PATH"
 else
-  echo "Error: no se encontró '$NAME' ni en presentaciones/ ni en talleres/." >&2
+  echo "Error: no se encontró '$NAME'$SOURCE_LABEL ni en presentaciones/ ni en talleres/." >&2
   exit 1
 fi

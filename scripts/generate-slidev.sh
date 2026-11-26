@@ -29,18 +29,12 @@ if [[ -f "$SOURCE" ]]; then
 elif [[ -f "$REPO_ROOT/$SOURCE" ]]; then
   SLIDES_FILE="$(cd "$REPO_ROOT/$(dirname "$SOURCE")" && pwd)/$(basename "$SOURCE")"
 else
-  # También aceptamos el nombre corto del proyecto, por ejemplo:
-  #   just slidev-dev curso-git
-  if TARGET_DIR="$("$REPO_ROOT/scripts/resolve-target.sh" "$SOURCE" 2>/dev/null)" && [[ -f "$TARGET_DIR/slidev/slides.md" ]]; then
-    SLIDES_FILE="$TARGET_DIR/slidev/slides.md"
-  else
-    echo "Error: no existe la fuente Slidev '$SOURCE'. Usa una ruta a slides.md o el nombre de un proyecto con slidev/slides.md." >&2
-    exit 1
-  fi
+  TARGET_DIR="$("$REPO_ROOT/scripts/resolve-target.sh" "$SOURCE" --slidev)"
+  SLIDES_FILE="$TARGET_DIR/slidev/slides.md"
 fi
 
 if [[ ! -x "$SLIDEV" ]]; then
-  echo "Error: no se encontró Slidev en $SLIDEV. Ejecuta 'npm install' dentro de presentaciones/." >&2
+  echo "Error: no se encontró Slidev en $SLIDEV. Ejecuta 'npm ci --prefix presentaciones' desde la raíz del repositorio." >&2
   exit 1
 fi
 

@@ -2,13 +2,22 @@
   "name": "__NOMBRE__-slidev",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "slidev slides.md",
     "build": "slidev build slides.md",
     "export": "slidev export slides.md"
   },
   "devDependencies": {
-    "@slidev/cli": "^52.1.0",
+    "@slidev/cli": "^53.0.0",
     "@slidev/theme-default": "^0.25.0"
+  },
+  "overrides": {
+    "mermaid": "11.16.1",
+    "dompurify": "3.4.16",
+    "image-size": "2.0.4",
+    "lodash-es": "4.18.1"
   }
 }

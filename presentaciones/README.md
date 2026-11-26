@@ -17,7 +17,8 @@ La decisión y los límites de la evaluación están documentados en
 Desde la raíz del repositorio:
 
 ```bash
-npm install --prefix presentaciones
+npm ci --prefix presentaciones
+just slidev-dev ia-tu-sabes
 just slidev-dev presentaciones/red-soberana-de-ia/slidev/slides.md
 just slidev-export presentaciones/red-soberana-de-ia/slidev/slides.md pdf
 just slidev-zip presentaciones/red-soberana-de-ia/slidev/slides.md
@@ -74,7 +75,12 @@ Ejemplo:
 
 ## Requisitos
 
-- Tener instalado [Marp CLI](https://marp.app/).
+- Node.js 22.12.0 o superior para Slidev 53.
+- Instalar las herramientas del repositorio con `npm ci --prefix presentaciones`.
+- Marp CLI y Slidev quedan gestionados por ese entorno local.
+- Si npm omite el script de instalación de Playwright, instala Chromium con
+  `npx playwright install chromium` dentro de `presentaciones/` o del proyecto
+  Slidev que vayas a exportar.
 - Los archivos Markdown deben estar en subcarpetas y cada carpeta debe tener su tema en `assets/css/theme.css`.
 
 ## Notas
