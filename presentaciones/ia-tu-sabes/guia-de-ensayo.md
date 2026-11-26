@@ -40,27 +40,23 @@ Explica el aprendizaje automático como el ajuste de modelos con datos. El apren
 
 ## Demo con Codex · 10:54 a 11:04
 
-El mismo apunte alimenta dos actividades simultáneas. En un chat, Codex construye una herramienta que se abre en el navegador. En el otro, Codex hace de tutor. Mientras se escribe el código, el público intenta explicar la idea con sus propias palabras. Luego la sala prueba el código que acaba de generarse.
+La audiencia verá dos tareas en paralelo: Codex adapta un portal didáctico y, en otro chat, guía una tutoría. El resultado de construcción se copia al IDE web de InsightBloom, donde se previsualiza y se publica como página temporal.
+
+El portal preparado está en [`IB-git/recursos/portal-ia-tu-sabes/`](https://github.com/rafex/IB-git/tree/main/recursos/portal-ia-tu-sabes). Ahí están el `index.html` base y una guía de preparación. La publicación de InsightBloom exige un workspace activo con permiso **Publicar página temporal**. Confirma ese permiso y deja el archivo base dentro del IDE antes de la charla.
 
 ### Antes de presentar
 
-Abre [los apuntes](demo-codex/fuente.md) y [la versión de respaldo](demo-codex/index.html). Esta última funciona abriendo el archivo en el navegador. Deja ambos chats de Codex listos y oculta las soluciones al proyectar. Desde la raíz del repositorio, crea una carpeta de trabajo y cópiale solo los apuntes.
+Abre [los apuntes](demo-codex/fuente.md) y deja a la vista el workspace del IDE web de InsightBloom con el portal base. Abre dos chats de Codex: **Construcción** y **Tutoría**. Comprueba antes que el botón **Publicar página temporal** esté visible y que el portal cargue en la vista previa.
 
-```bash
-demo_dir=$(mktemp -d /tmp/ia-tu-sabes-demo.XXXXXX)
-cp presentaciones/ia-tu-sabes/demo-codex/fuente.md "$demo_dir/"
-printf '%s\n' "$demo_dir"
-```
-
-Abre esa carpeta en el chat **Construcción**. En el chat **Tutoría**, pega el texto de `fuente.md` bajo el prompt. Ten lista la ventana del navegador para abrir el archivo nuevo cuando esté escrito.
+En **Construcción**, abre el repositorio `IB-git` y ubica `recursos/portal-ia-tu-sabes/index.html`. En **Tutoría**, pega el texto de `demo-codex/fuente.md` después del prompt. Ten abierto en InsightBloom el archivo `index.html` del workspace de publicación.
 
 ### Minuto 0 a 1 · Encargo a Codex
 
 En **Construcción**, ejecuta este prompt y cambia al chat de tutoría mientras trabaja.
 
-> Lee `fuente.md` y crea `index.html`. Construye una herramienta de repaso en español, en un solo archivo HTML que pueda abrir directamente en el navegador, con CSS y JavaScript nativos. Usa únicamente el contenido de los apuntes. Haz tres preguntas de opción múltiple, una a la vez. En el primer fallo da solo una pista y permite otro intento. Después de un acierto o de un segundo fallo, explica la respuesta y permite avanzar. Guarda para repasar cualquier pregunta donde hubo un fallo, aunque la persona acierte después. Al terminar, incluye un botón para repetir solo esas preguntas. Implementa primero el flujo completo. Comprueba que el JavaScript sea válido y resume cómo verificar en el navegador el fallo, el reintento y el repaso. Escribe solo en esta carpeta.
+> En `recursos/portal-ia-tu-sabes/index.html`, adapta la pregunta final y añade una nota breve que conecte el portal con el uso de IA que proponga el público. Conserva el resto del portal y su diseño adaptable. No añadas dependencias, JavaScript, formularios, iframes ni recursos externos. Devuelve solo el fragmento HTML actualizado y señala dónde pegarlo.
 
-### Minuto 1 a 4 · Tutoría mientras se escribe el código
+### Minuto 1 a 4 · Tutoría en paralelo
 
 En **Tutoría**, envía este prompt seguido de los apuntes.
 
@@ -68,20 +64,15 @@ En **Tutoría**, envía este prompt seguido de los apuntes.
 
 Pide una respuesta a la sala y escríbela tal como se dijo. Si todos aciertan, ensaya de forma explícita un error típico con «son dos familias separadas». La pista que puedes usar si el tutor se adelanta es «¿qué palabra de los apuntes indica que una técnica pertenece a la otra?». Luego cambia de contexto y pide clasificar una red de muchas capas entrenada con vibraciones de un motor. Para justificarlo, la audiencia debe identificar la arquitectura y el entrenamiento con datos.
 
-### Minuto 4 a 8 · Prueba del resultado en el navegador
+### Minuto 4 a 8 · Revisión del portal en el IDE
 
-Abre el `index.html` que escribió Codex. Al minuto cuatro, si todavía no se puede usar, abre la [versión de respaldo](demo-codex/index.html) e indica que es la versión preparada para mantener el ritmo. Si además falla la conexión, puedes leer la pregunta y la pista al público y hacer toda la prueba con ese archivo.
+Pega el fragmento de Codex en el `index.html` del IDE web y guarda. Abre la vista previa, muestra el cambio personalizado y pide a la audiencia resolver el reto de comprensión incluido. Si el evento no permite publicar, conserva la vista previa como demostración y sigue con la conversación.
 
-1. En la primera pregunta, marca «Son dos familias independientes». Debe aparecer una pista y debe seguir disponible el botón **Comprobar**. La aplicación todavía debe esperar la respuesta.
-2. Marca «El aprendizaje profundo es una rama del automático». La explicación debe mencionar las redes de varias capas.
-3. Acierta las dos preguntas restantes. En la segunda elige «Aprendizaje automático». En la tercera elige la opción que menciona la red de muchas capas.
-4. Abre **Repasar pendientes**. Debe aparecer solo la primera pregunta. Explica que queda pendiente porque necesitaste una pista, aunque hayas acertado después.
+### Minuto 8 a 10 · Publicación en InsightBloom
 
-### Minuto 8 a 10 · Cambio pedido por el público
+Pide a una persona abrir **Publicar página temporal**. Copien la URL y ábranla en otra pestaña. Explica que el IDE envió una instantánea estática del portal y que la publicación puede revocarse o expira según la configuración del evento. Si falta tiempo, muestra el resultado y deja la URL visible.
 
-Pide a alguien un contexto cotidiano. Si nadie propone uno, usa vibraciones de un motor. Pide a Codex que adapte el ejemplo de sonidos en la tercera tarjeta, conserve la explicación sobre una red de muchas capas entrenada con datos y revise que las otras dos preguntas se mantengan. Recarga y comprueba el cambio. Si falta tiempo, describe el cambio, muestra la prueba de repaso ya hecha y recoge una explicación de la audiencia.
-
-Cierra la demo con dos preguntas. «¿Cómo supimos que la herramienta funcionaba? ¿Cómo supimos que nosotros entendimos la idea?». La primera se comprueba con el intento y el repaso. La segunda, justificando el caso nuevo con palabras propias.
+Cierra la demo con dos preguntas. «¿Qué tarea delegamos?» y «¿Cómo comprobamos que el resultado nos sirve?».
 
 ## Cierre de la ponencia · 11:04 a 11:10
 

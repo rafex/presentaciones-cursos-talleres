@@ -402,17 +402,17 @@ transition: slide-up
 
 <div class="columns">
 <section>
-<h2>Codex escribe el código</h2>
-<p>Convierte los apuntes en una herramienta que hace preguntas, da pistas y permite repasar los errores.</p>
+<h2>Codex adapta un portal</h2>
+<p>Personaliza una página didáctica y la publicamos desde el IDE web de InsightBloom.</p>
 </section>
 <section v-click>
 <h2>La sala practica con un tutor</h2>
-<p>Mientras se escribe el código, un segundo chat guía una respuesta y propone un caso nuevo.</p>
+<p>Al mismo tiempo, otro chat guía una respuesta y propone un caso nuevo.</p>
 </section>
 </div>
 
 <!--
-Minutos 0 a 4. Avanza una vez para revelar el papel del tutor. El guion completo y los dos prompts están en guia-de-ensayo.md. Abre un chat Construcción con una carpeta que contenga solo demo-codex/fuente.md. Lanza el encargo y pasa al chat Tutoría mientras Codex escribe. Pega los mismos apuntes y usa las respuestas de la sala.
+Minutos 0 a 4. Avanza una vez para revelar el papel del tutor. El portal preparado vive en IB-git/recursos/portal-ia-tu-sabes/index.html. Antes de la charla, comprueba el workspace activo del IDE web de InsightBloom y que aparece «Publicar página temporal». Deja allí el portal base. En un chat de Codex pide adaptar la pregunta de cierre a una sugerencia de la audiencia. En el segundo chat pega los apuntes de demo-codex/fuente.md y ejecuta la tutoría. Pega el fragmento generado en el index.html del IDE y guarda.
 Pregunta de inicio: ¿cómo se relacionan el aprendizaje automático y el profundo? Si hace falta una pista, señala la palabra «rama» en los apuntes. Pide a alguien que explique la relación con sus palabras.
 -->
 
@@ -424,20 +424,20 @@ class: paper
 
 <div class="columns">
 <section>
-<h2>Prueba del código</h2>
-<p>Provocamos un error, pedimos una pista y comprobamos que el repaso solo muestra esa pregunta.</p>
+<h2>Portal publicado</h2>
+<p>Previsualizamos el cambio, publicamos una página temporal y abrimos su URL.</p>
 </section>
 <section>
 <h2>Prueba de comprensión</h2>
-<p>La sala propone un ejemplo nuevo. Lo incorporamos y justificamos qué técnica se usó.</p>
+<p>La sala responde al tutor y explica qué técnica aparece en un caso nuevo.</p>
 </section>
 </div>
 
 <p class="takeaway">¿Cómo sabemos que funciona? ¿Cómo sabemos que aprendimos?</p>
 
 <!--
-Minutos 4 a 8. Abre el index.html generado. Si al minuto cuatro todavía no se puede usar, muestra demo-codex/index.html como versión preparada. Elige primero «Son dos familias independientes» y comprueba que aparece una pista. Acierta después y completa la ronda. Solo la primera pregunta debe aparecer en Repasar pendientes.
-Minutos 8 a 10. Pide un contexto al público. Por ejemplo, una red de muchas capas que distingue vibraciones de un motor. Pide a Codex que actualice la tercera pregunta, recarga y comprueba el cambio. La respuesta se justifica por la red de muchas capas entrenada con datos.
+Minutos 4 a 7. Revisa en la vista previa la adaptación sugerida por Codex y el reto de comprensión del portal. Pide a una persona resolverlo.
+Minutos 7 a 10. Pulsa «Publicar página temporal», abre la URL aislada y explica que InsightBloom publica una instantánea estática del workspace. La preparación del IDE y el portal base son requisitos previos; si el evento no habilitó la publicación, muestra la vista previa.
 -->
 
 ---

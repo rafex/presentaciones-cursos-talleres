@@ -25,7 +25,7 @@ Los casos de las operadoras telefónicas y los faroleros muestran cómo puede ca
 
 ## 10:54 a 11:04 · Demo en vivo con Codex
 
-Mientras Codex convierte los apuntes de la charla en una herramienta de práctica, el público resuelve una pregunta con ayuda de un tutor. Después probamos la herramienta, pedimos una pista y repetimos las preguntas que quedaron pendientes. La dinámica se puede seguir desde la sala sin instalar software.
+Codex adapta un portal didáctico mientras un segundo chat guía una tutoría. La audiencia propone un cambio, lo revisa en el IDE web de InsightBloom y publica el portal como página temporal.
 
 ## 11:04 a 11:10 · Cierre de la ponencia
 
