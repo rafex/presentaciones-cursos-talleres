@@ -177,16 +177,6 @@
 .ethics p { border-bottom: 1px solid var(--line); padding: 13px 0 19px; }
 .ethics strong { color: var(--accent); }
 
-.slidev-layout .prompt {
-  border: 0;
-  border-left: 4px solid var(--accent);
-  background: #212438;
-  color: inherit;
-  font: inherit;
-  margin: 28px 0;
-  padding: 20px 26px;
-}
-
 .closing h1 { max-width: 850px; font-size: 58px; }
 .closing .closing-contact { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 18px; }
 .closing .closing-contact p { font-size: 19px; margin-bottom: 8px; }

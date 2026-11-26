@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repaso de aprendizaje automático</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f2e7;
+      --ink: #151d2c;
+      --muted: #515663;
+      --accent: #8c3c17;
+      --line: #c8bba7;
+      font-family: system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 40px, 820px); margin: 48px auto; }
+    header { padding-bottom: 24px; border-bottom: 2px solid var(--accent); }
+    h1, h2 { line-height: 1.1; letter-spacing: -.035em; }
+    h1 { font-size: clamp(2.25rem, 6vw, 4rem); margin: .1em 0; }
+    h2 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 0 0 20px; }
+    p, legend { line-height: 1.5; }
+    details { margin-top: 25px; }
+    summary { width: fit-content; cursor: pointer; font-weight: 700; }
+    details p { color: var(--muted); max-width: 68ch; }
+    #quiz { margin-top: 34px; }
+    #progress { margin: 0 0 10px; color: var(--accent); font-weight: 700; }
+    fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+    legend { font-weight: 750; font-size: clamp(1.35rem, 4vw, 2.1rem); margin-bottom: 14px; }
+    .option {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      border-top: 1px solid var(--line);
+      padding: 12px 2px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .option:last-child { border-bottom: 1px solid var(--line); }
+    input { accent-color: var(--accent); }
+    button {
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+      border-radius: 4px;
+      padding: .65em .9em;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button.secondary { color: var(--ink); background: transparent; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    #feedback { margin: 18px 0 0; font-size: 1.05rem; }
+    #feedback:not(:empty) { border-left: 3px solid var(--accent); padding-left: 12px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    @media (max-width: 540px) { main { margin-top: 26px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Aprendizaje automático y profundo</h1>
+      <details>
+        <summary>Leer los apuntes</summary>
+        <p>El aprendizaje automático ajusta modelos a partir de datos. Un árbol de decisión entrenado para clasificar casos es un ejemplo.</p>
+        <p>El aprendizaje profundo es una rama del aprendizaje automático que usa redes neuronales de varias capas. El tipo de dato, por sí solo, no determina la técnica.</p>
+      </details>
+    </header>
+
+    <section id="quiz" aria-label="Preguntas de repaso">
+      <p id="progress"></p>
+      <form id="question-form">
+        <fieldset id="choices">
+          <legend id="question" tabindex="-1"></legend>
+          <div id="options"></div>
+        </fieldset>
+        <p id="feedback" role="status"></p>
+        <div class="actions">
+          <button id="check" type="submit">Comprobar</button>
+          <button id="next" type="button" hidden>Siguiente</button>
+        </div>
+      </form>
+      <div id="results" hidden>
+        <h2 id="result-title" tabindex="-1">Resultados</h2>
+        <p id="summary"></p>
+        <div class="actions">
+          <button id="review" type="button">Repasar pendientes</button>
+          <button id="restart" class="secondary" type="button">Reiniciar todo</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const cards = [
+      {
+        question: "¿Cómo se relacionan el aprendizaje automático y el profundo?",
+        options: ["Son dos familias independientes.", "El aprendizaje profundo es una rama del automático.", "El aprendizaje automático es una rama del profundo."],
+        correct: 1,
+        hint: "En los apuntes, una de las técnicas se describe como una rama de la otra.",
+        explanation: "El aprendizaje profundo pertenece al aprendizaje automático y usa redes neuronales de varias capas."
+      },
+      {
+        question: "Un árbol de decisión se entrenó con datos para clasificar casos. ¿Qué técnica usa?",
+        options: ["Aprendizaje automático.", "Aprendizaje profundo por clasificar casos.", "El tipo de dato decide la técnica."],
+        correct: 0,
+        hint: "Fíjate en qué tipo de modelo se entrena. Los apuntes mencionan el árbol de decisión.",
+        explanation: "El árbol entrenado es un ejemplo de aprendizaje automático. La clasificación por sí sola no indica el uso de una red profunda."
+      },
+      {
+        question: "¿Por qué una red entrenada para distinguir sonidos podría ser aprendizaje profundo?",
+        options: ["Porque el dato de entrada es sonido.", "Porque tiene dos categorías de salida.", "Porque el modelo es una red neuronal de muchas capas."],
+        correct: 2,
+        hint: "Busca una propiedad de la red. El tipo de dato por sí solo no identifica la técnica.",
+        explanation: "La arquitectura de muchas capas identifica el aprendizaje profundo. En los apuntes, la red aprende a distinguir sonidos a partir de grabaciones."
+      }
+    ];
+
+    const progress = document.getElementById("progress");
+    const form = document.getElementById("question-form");
+    const choices = document.getElementById("choices");
+    const question = document.getElementById("question");
+    const options = document.getElementById("options");
+    const feedback = document.getElementById("feedback");
+    const check = document.getElementById("check");
+    const next = document.getElementById("next");
+    const results = document.getElementById("results");
+    const summary = document.getElementById("summary");
+    const review = document.getElementById("review");
+
+    let queue = [];
+    let pending = new Set();
+    let position = 0;
+    let attempts = 0;
+    let roundName = "";
+
+    function startRound(nextQueue, name, moveFocus = true) {
+      queue = nextQueue;
+      pending = new Set();
+      position = 0;
+      roundName = name;
+      results.hidden = true;
+      form.hidden = false;
+      showQuestion(moveFocus);
+    }
+
+    function showQuestion(moveFocus = true) {
+      const card = queue[position];
+      attempts = 0;
+      progress.textContent = roundName + " · " + (position + 1) + " de " + queue.length;
+      question.textContent = card.question;
+      choices.disabled = false;
+      feedback.textContent = "";
+      check.hidden = false;
+      next.hidden = true;
+      next.textContent = position === queue.length - 1 ? "Ver resultados" : "Siguiente";
+
+      options.replaceChildren(...card.options.map((text, index) => {
+        const label = document.createElement("label");
+        label.className = "option";
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "answer";
+        radio.value = index;
+        radio.required = true;
+        label.append(radio, document.createTextNode(text));
+        return label;
+      }));
+      if (moveFocus) question.focus();
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const answer = new FormData(form).get("answer");
+      if (answer === null || choices.disabled) return;
+      const card = queue[position];
+      const correct = Number(answer) === card.correct;
+      attempts += 1;
+
+      if (!correct) {
+        pending.add(card);
+        if (attempts === 1) {
+          feedback.textContent = "Pista. " + card.hint;
+          return;
+        }
+      }
+
+      feedback.textContent = (correct ? "Correcto. " : "Explicación. ") + card.explanation;
+      choices.disabled = true;
+      check.hidden = true;
+      next.hidden = false;
+      next.focus();
+    });
+
+    next.addEventListener("click", () => {
+      position += 1;
+      if (position < queue.length) {
+        showQuestion();
+        return;
+      }
+      progress.textContent = roundName + " finalizado";
+      form.hidden = true;
+      results.hidden = false;
+      summary.textContent = pending.size + " de " + queue.length + " preguntas quedaron pendientes de repaso.";
+      review.hidden = pending.size === 0;
+      document.getElementById("result-title").focus();
+    });
+
+    review.addEventListener("click", () => startRound([...pending], "Repaso"));
+    document.getElementById("restart").addEventListener("click", () => startRound(cards, "Práctica"));
+    startRound(cards, "Práctica", false);
+  </script>
+</body>
+</html>

@@ -283,16 +283,48 @@ Recupera las preguntas de la versión original sobre acceso, privacidad, creativ
 ---
 ---
 
-# Demo en vivo
+# Construir y estudiar con Codex
 
-<p class="lead">Preparar un aviso breve para confirmar asistencia a un taller.</p>
+<p class="lead">Diez minutos. Los mismos apuntes sobre aprendizaje automático y profundo.</p>
 
-<blockquote class="prompt">Redacta un aviso de hasta 60 palabras. El taller es el jueves a las 18:00. Pide confirmar asistencia antes del miércoles. Deja pendiente el lugar y usa un tono cercano.</blockquote>
-
-<p class="takeaway">¿Respetó los datos y dejó claro qué debe hacer quien lo reciba?</p>
+<div class="columns">
+<section>
+<h2>Codex escribe el código</h2>
+<p>Convierte los apuntes en una herramienta que hace preguntas, da pistas y permite repasar los errores.</p>
+</section>
+<section>
+<h2>La sala practica con un tutor</h2>
+<p>Mientras se escribe el código, un segundo chat guía una respuesta y propone un caso nuevo.</p>
+</section>
+</div>
 
 <!--
-Usa el asistente que tengas disponible. Primero pregunta al público qué revisaría. Luego comprueba el límite, la fecha, el plazo, el tono y el lugar pendiente. Haz una corrección en vivo. Si no hay conexión, lee este ejemplo de respaldo: «Hola, te esperamos en el taller del jueves a las 18:00 en el aula 3. Confirma tu asistencia antes del miércoles». Pide detectar el lugar inventado y corregir el texto.
+Minutos 0 a 4. El guion completo y los dos prompts están en guia-de-ensayo.md. Abre un chat Construcción con una carpeta que contenga solo demo-codex/fuente.md. Lanza el encargo y pasa al chat Tutoría mientras Codex escribe. Pega los mismos apuntes y usa las respuestas de la sala.
+Pregunta de inicio: ¿cómo se relacionan el aprendizaje automático y el profundo? Si hace falta una pista, señala la palabra «rama» en los apuntes. Pide a alguien que explique la relación con sus palabras.
+-->
+
+---
+class: paper
+---
+
+# Prueba y mejora en vivo
+
+<div class="columns">
+<section>
+<h2>Prueba del código</h2>
+<p>Provocamos un error, pedimos una pista y comprobamos que el repaso solo muestra esa pregunta.</p>
+</section>
+<section>
+<h2>Prueba de comprensión</h2>
+<p>La sala propone un ejemplo nuevo. Lo incorporamos y justificamos qué técnica se usó.</p>
+</section>
+</div>
+
+<p class="takeaway">¿Cómo sabemos que funciona? ¿Cómo sabemos que aprendimos?</p>
+
+<!--
+Minutos 4 a 8. Abre el index.html generado. Si al minuto cuatro todavía no se puede usar, muestra demo-codex/index.html como versión preparada. Elige primero «Son dos familias independientes» y comprueba que aparece una pista. Acierta después y completa la ronda. Solo la primera pregunta debe aparecer en Repasar pendientes.
+Minutos 8 a 10. Pide un contexto al público. Por ejemplo, una red de muchas capas que distingue vibraciones de un motor. Pide a Codex que actualice la tercera pregunta, recarga y comprueba el cambio. La respuesta se justifica por la red de muchas capas entrenada con datos.
 -->
 
 ---
@@ -333,5 +365,5 @@ class: cover-page closing
 </div>
 
 <!--
-Lee la pregunta en voz alta y deja unos segundos para pensar. Si nadie toma la palabra, comparte un ejemplo: «Si la IA me ahorra tiempo preparando el aviso del taller, usaría esos minutos para hablar con alguien que todavía tiene dudas». Invita a una persona a compartir su ejemplo y deja esta diapositiva visible durante la conversación.
+Lee la pregunta en voz alta y deja unos segundos para pensar. Si nadie toma la palabra, comparte un ejemplo: «Mientras Codex armaba el repaso, pudimos escuchar cómo alguien explicaba la idea y darle una pista». Invita a una persona a compartir su ejemplo y deja esta diapositiva visible durante la conversación.
 -->
