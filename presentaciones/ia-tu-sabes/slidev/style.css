@@ -59,6 +59,19 @@
 .slidev-layout .lead { font-size: 26px; color: var(--secondary); }
 .slidev-layout .takeaway { color: var(--accent); font-weight: 750; font-size: 27px; }
 
+.slidev-layout .history-quote {
+  background: transparent;
+  border-left: 3px solid var(--accent);
+  color: inherit;
+  font-size: 27px;
+  font-style: normal;
+  line-height: 1.35;
+  margin: 0 0 9px;
+  padding: 5px 0 5px 17px;
+}
+
+.slidev-layout .source-line { color: var(--secondary); font-size: 16px; }
+
 .slidev-layout.cover-page {
   position: relative;
   display: flex;
@@ -85,6 +98,22 @@
   object-fit: cover;
   mask-image: linear-gradient(to right, transparent, black 17%);
 }
+
+.cover-page .rafex-logo {
+  background: var(--paper);
+  border-radius: 6px;
+  height: auto;
+  padding: 8px 12px;
+  width: 144px;
+}
+
+.cover-page .opening-logo {
+  position: absolute;
+  right: 32px;
+  top: 30px;
+}
+
+.cover-page .closing-logo { margin-bottom: 21px; }
 
 .split {
   display: grid;
@@ -113,9 +142,10 @@
   align-items: baseline;
   gap: 12px;
   margin: 0;
-  padding: 8px 0;
+  padding: 6px 0;
   border-top: 1px solid var(--line);
   font-size: 21px;
+  line-height: 1.4;
 }
 
 .timeline strong { color: var(--accent); font-variant-numeric: tabular-nums; }
@@ -193,5 +223,5 @@
 .closing .closing-contact a { text-decoration: underline; text-underline-offset: 4px; }
 
 .slidev-layout .reading { padding-left: 25px; font-size: 19px; }
-.slidev-layout .reading li { margin: 7px 0; }
+.slidev-layout .reading li { margin: 6px 0; line-height: 1.5; }
 .reading a { text-decoration: underline; text-underline-offset: 3px; }

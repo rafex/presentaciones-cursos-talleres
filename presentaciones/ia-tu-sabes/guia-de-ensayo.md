@@ -1,26 +1,36 @@
 # Borrador de ensayo de ¿IA tú sabes?
 
-Guion de unos **35 minutos**, con una demo de diez minutos. La idea que recorre la charla es que llevamos décadas explorando qué pueden hacer las máquinas. En cada uso de IA conviene decidir qué tarea delegar, cómo comprobar el resultado y qué valor aporta el tiempo recuperado.
+**Viernes 27 de noviembre de 2026. Ponencia: 10:30 a 11:10; preguntas y respuestas: 11:10 a 11:30 (hora local).** Universidad Tecnológica de Xicotepec de Juárez, Puebla. [Ubicación en Google Maps](https://www.google.com/maps/place/Universidad+Tecnol%C3%B3gica+de+Xicotepec+de+Ju%C3%A1rez/@20.237791,-97.9974912,17713m/data=!3m1!1e3!4m6!3m5!1s0x85d08602491e37a1:0x4bbea4aede57d500!8m2!3d20.237786!4d-97.9575799!16s%2Fg%2F120sdgvs)
+
+Guion de ponencia de **40 minutos**, con una demo de diez minutos, seguido de **20 minutos para preguntas y respuestas**. La charla recorre cómo han cambiado las ideas sobre lo que pueden hacer las máquinas. Cada ejemplo plantea qué tarea delegar, cómo comprobar el resultado y qué hacer con el tiempo recuperado.
 
 [Presentación Slidev](slidev/slides.md)
 
-## Apertura · 0 a 3 min
+## Apertura · 10:30 a 10:33
 
-**Portada y anécdota de la UV.** «¿En qué año creen que alguien escribió un libro sobre máquinas que piensan?» Toma un par de respuestas. Cuenta el reto de programación con los detalles que recuerdes. Usa la anécdota para preguntar qué diferencia hay entre tener una solución y poder explicarla o adaptarla.
+**Portada y anécdota de la UV.** «Gracias por recibirme en la Universidad Tecnológica de Xicotepec de Juárez. Les quiero contar de un reto de programación que me hizo pensar en qué significa saber resolver un problema». Cuenta el reto con los detalles que recuerdes. Luego pregunta «¿En qué año creen que alguien escribió un libro sobre máquinas que piensan?». Toma un par de respuestas y pasa a la historia.
 
-## Historia y comprensión · 3 a 11 min
+## Historia y comprensión · 10:33 a 10:44
 
-**Berkeley y la cronología.** «En 1949, Edmund Berkeley ya hablaba de “cerebros gigantes”. El libro explicaba computadoras de su época y se preguntaba cómo afectarían a la sociedad». Señala en la línea del tiempo que Turing propuso el juego de imitación en 1950 y que la propuesta de Dartmouth usó el término *inteligencia artificial* en 1955, antes del taller de 1956.
+Usa la flecha derecha para revelar las etapas del reconocedor de Berkeley, los pares de hitos de la cronología y el recorrido de la caja china. En Watson, revela la búsqueda de evidencia antes de la estimación de confianza.
+
+**Drozhzhin y la automatización soviética.** Dedica unos dos minutos a *Разумные машины* (*Máquinas razonables*). La primera edición es de 1935 y los pasajes de la charla están tomados de la edición ampliada de 1936. En los capítulos I y II, Drozhzhin pasa del autómata de relojería que hace una demostración al «robot» que cumple una tarea concreta, como encender un faro. En el capítulo VII, sigue el trabajo de una panadería industrial. Las máquinas amasan y porcionan, y el panadero pasa a vigilar el proceso. Al final del capítulo proyecta fábricas con muchos menos trabajadores.
+
+El libro salió durante el segundo plan quinquenal de la URSS (1933–1937). Drozhzhin esperaba que la automatización liberara tiempo para la ciencia, el arte o el deporte bajo el socialismo, mientras atribuía el desempleo al uso capitalista de las máquinas. Presenta esa interpretación como la postura del autor y enlázala con la pregunta de la charla. «Cuando una tarea se automatiza, ¿quién se queda con el tiempo ganado?». [Edición de 1936, caps. I, II y VII](https://sheba.spb.ru/za/razumnye-mashiny-1936.htm) · [Informe de la OIT de 1934](https://www.ilo.org/public/libdoc/ilo/P/09608/09608%281934-50%29.pdf)
+
+**Berkeley y los “cerebros gigantes”.** Dedica unos tres minutos a tres momentos del libro de 1949. En el capítulo 1, pp. 7–8, Berkeley cuenta que una máquina puede examinar un resultado y elegir. Distingue esas operaciones de interpretar una situación compleja, algo que consideraba pendiente. En el capítulo 3, pp. 22–40, explica cómo construir a Simon, una máquina didáctica de relés y cinta perforada. Usa su ejemplo de selección. «Si 2 es mayor que 0, elige 2. En caso contrario, elige 3». Simon ilustra cómo representar una regla y hacer que un circuito la ejecute. Si preguntan por algo más allá de la aritmética, el capítulo 9 describe una calculadora que comprueba casos de verdad lógica. [Capítulo 1](https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#Page_7) · [Capítulo 3](https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_3) · [Capítulo 9](https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_9)
+
+En el capítulo 11, pp. 185–188, Berkeley imagina transcribir voz y describe un reconocedor más general. Propone comparar observaciones con patrones conocidos, buscar regularidades y reaccionar cuando se alcanza una coincidencia suficiente. Ahí se asoman preguntas que hoy asociamos con la IA. ¿Cómo representa la máquina lo que observa? ¿Cómo decide que ha reconocido algo? Su propuesta usa instrumentos, reglas y programas. Cuando dice que una máquina «aprende» lo que le dicen en el capítulo 1, habla de recibir instrucciones. Para pasar a Searle, pregunta qué podemos inferir de una transcripción correcta. Señala en la cronología que el juego de imitación de Turing llegó en 1950 y la propuesta de Dartmouth en 1955. [Capítulo 11 y esquema del reconocedor](https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_11)
 
 **La caja china.** Recorre el dibujo de izquierda a derecha. Entra una pregunta, alguien que desconoce el chino consulta el manual y sale una respuesta apropiada. Pregunta al público qué evidencia necesitaría para atribuirle comprensión. Searle formuló un argumento filosófico. Una de las respuestas posibles es considerar el sistema entero, incluida la persona y sus reglas.
 
 **Watson.** En 2011, el sistema de IBM analizó pistas, comparó respuestas posibles y estimó su confianza durante el concurso. Su victoria en *Jeopardy!* muestra el alcance de un sistema construido para una tarea concreta. Pregunta qué información necesitaríamos para juzgar su desempeño en una tarea distinta.
 
-## Técnicas y alcance · 11 a 14 min
+## Técnicas y alcance · 10:44 a 10:47
 
 Explica el aprendizaje automático como el ajuste de modelos con datos. El aprendizaje profundo pertenece a esa familia y usa redes neuronales de varias capas. La IA generativa describe una clase de resultados, como texto o imágenes. La inteligencia artificial general plantea una pregunta distinta sobre la amplitud de capacidades de un sistema.
 
-## Oficios, herramientas y criterio · 14 a 21 min
+## Oficios, herramientas y criterio · 10:47 a 10:54
 
 **Las operadoras y los faroleros.** En ambos casos, el servicio continuó. La marcación directa cambió cómo se conectaban las llamadas y la iluminación eléctrica redujo la necesidad de encender faroles a mano. Luego usa el caso de un equipo que delega el primer borrador de un mensaje. Pregunta quién verifica los datos, quién atiende al cliente y quién responde por el resultado.
 
@@ -28,7 +38,7 @@ Explica el aprendizaje automático como el ajuste de modelos con datos. El apren
 
 **Decisiones de uso.** Pide un ejemplo de datos que la audiencia evitaría compartir. Cierra este bloque con tres preguntas para cualquier uso concreto. ¿Qué datos comparto? ¿Qué voy a publicar y a quién debo dar crédito? ¿Vale la pena el costo de hacerlo así?
 
-## Demo con Codex · 21 a 31 min
+## Demo con Codex · 10:54 a 11:04
 
 El mismo apunte alimenta dos actividades simultáneas. En un chat, Codex construye una herramienta que se abre en el navegador. En el otro, Codex hace de tutor. Mientras se escribe el código, el público intenta explicar la idea con sus propias palabras. Luego la sala prueba el código que acaba de generarse.
 
@@ -73,9 +83,13 @@ Pide a alguien un contexto cotidiano. Si nadie propone uno, usa vibraciones de u
 
 Cierra la demo con dos preguntas. «¿Cómo supimos que la herramienta funcionaba? ¿Cómo supimos que nosotros entendimos la idea?». La primera se comprueba con el intento y el repaso. La segunda, justificando el caso nuevo con palabras propias.
 
-## Cierre · 31 a 35 min
+## Cierre de la ponencia · 11:04 a 11:10
 
-Las fuentes quedan antes del cierre para poder dejar visible la diapositiva de contacto. Lee en voz alta «Si la IA te ahorrara diez minutos hoy, ¿en qué los usarías?». Deja unos segundos para pensar. Si nadie toma la palabra, comparte tu ejemplo. «Si la IA me ayuda a escribir el primer borrador de una función, puedo dedicar esos minutos a probar casos que habría pasado por alto». Invita a alguien a plantear su propia tarea y di cómo podrían seguir en contacto.
+Deja a la vista la diapositiva de contacto y lee «Si la IA te ahorrara dos horas hoy, ¿en qué las usarías?». Deja unos segundos para pensar. Si nadie toma la palabra, comparte tu ejemplo. «Si Codex me adelanta el código de un ejercicio, usaría esas dos horas para sentarme con estudiantes y entender dónde se atoran». Invita a la audiencia a llevarse la pregunta y deja visibles tus datos de contacto.
+
+## Preguntas y respuestas · 11:10 a 11:30
+
+Abre el espacio para preguntas y comentarios. Si el silencio aparece, retoma una pregunta de la charla: «¿Qué tarea delegarías a una herramienta y cómo comprobarías el resultado?». Agradece al público al cerrar.
 
 ## Ejercicio breve para ensayar aparte
 

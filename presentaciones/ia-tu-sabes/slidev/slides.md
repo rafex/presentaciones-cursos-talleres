@@ -8,6 +8,7 @@ colorSchema: dark
 fonts:
   provider: none
 transition: fade
+clickAnimation: up
 class: cover-page
 ---
 
@@ -19,6 +20,7 @@ class: cover-page
 <p class="byline">Raúl Eduardo González Argote</p>
 
 <img class="cover-photo" src="./assets/images/portada.jpg" alt="Ilustración de una sala de cómputo con equipos de mediados del siglo XX">
+<img class="rafex-logo opening-logo" src="./assets/images/rafex.png" alt="Rafex · Una idea diferente">
 
 <!--
 Abre con la pregunta: ¿en qué año creen que empezamos a hablar de máquinas capaces de pensar?
@@ -52,6 +54,60 @@ Cuenta la anécdota con los detalles que recuerdes. Úsala para preguntar qué d
 class: paper
 ---
 
+<div class="imprint">URSS · 1935</div>
+
+# <span lang="ru">Разумные машины</span>
+
+<p class="lead"><em>Máquinas razonables</em>, de O. Drozhzhin</p>
+
+<div class="columns">
+<section>
+<h2>Androides de exhibición</h2>
+<p>Los autómatas de los Jaquet-Droz escribían, dibujaban o tocaban música. El libro los presenta como ingenios de relojería para entretener.</p>
+</section>
+<section>
+<h2>Robots que hacen un trabajo</h2>
+<p>Drozhzhin llama robot a una máquina capaz de actuar por sí sola en una tarea. Su ejemplo es un faro que enciende y apaga su lámpara automáticamente.</p>
+</section>
+</div>
+
+<!--
+La primera edición es de 1935. Los ejemplos de estas diapositivas proceden de la segunda edición ampliada, de 1936. El apellido Дрожжин puede leerse aproximadamente como «Drozhzhin».
+Cap. I, «Androides» (p. 3 y ss.). Los autómatas de los Jaquet-Droz imitan movimientos humanos mediante mecanismos de relojería. Cap. II, «Robots» (p. 16 y ss.). Drozhzhin presenta máquinas que realizan una tarea automáticamente aunque su forma no sea humana. El ejemplo del faro abre el apartado de la p. 18. Su idea de «máquina razonable» describe autonomía operativa.
+Ediciones en el catálogo de la Universidad Herzen: https://lib.herzen.spb.ru/catalog/6041
+Texto de la edición ampliada: https://sheba.spb.ru/za/razumnye-mashiny-1936.htm
+-->
+
+---
+---
+
+# ¿Quién gana al automatizar?
+
+<blockquote class="history-quote">El panadero «vigila las máquinas, controla su funcionamiento».</blockquote>
+<p class="source-line">O. Drozhzhin, cap. VII, «Fábricas automáticas» (1936, traducción propia)</p>
+
+<div class="columns">
+<section>
+<h2>Segundo plan quinquenal</h2>
+<p>En la URSS de Stalin, el plan de 1933 a 1937 impulsaba la industrialización. En la panadería del libro, las máquinas amasaban, porcionaban y llevaban la masa al horno.</p>
+</section>
+<section>
+<h2>La previsión de Drozhzhin</h2>
+<p>Imaginó fábricas con muchas menos personas. Atribuía al capitalismo el riesgo de desempleo y al socialismo la posibilidad de liberar tiempo para otras actividades.</p>
+</section>
+</div>
+
+<!--
+El capítulo VII, «Fábricas automáticas», trata las panaderías industriales en la p. 268 y ss. El original del fragmento citado es «следит за машинами, контролирует их работу». En «La era de las máquinas razonables» (p. 286 y ss.), el autor imagina fábricas con muchos menos trabajadores y contrapone el desempleo que atribuye al capitalismo al tiempo libre que espera del socialismo. También cita a Stalin para insistir en la formación de quien opera la tecnología. Son el pronóstico y la postura política del autor.
+El segundo plan quinquenal abarcó 1933–1937. La conexión con el bloque sobre oficios es preguntar quién supervisa, qué tareas se reducen y quién gana tiempo.
+Texto primario: https://sheba.spb.ru/za/razumnye-mashiny-1936.htm
+Contexto del segundo plan quinquenal: https://www.ilo.org/public/libdoc/ilo/P/09608/09608%281934-50%29.pdf
+-->
+
+---
+class: paper
+---
+
 <div class="split book">
 <div>
 
@@ -61,7 +117,7 @@ class: paper
 
 <p class="lead">Edmund C. Berkeley</p>
 
-Berkeley presentó computadoras como ENIAC al público y se preguntó qué podrían hacer esas máquinas por la sociedad.
+Al explicar computadoras como ENIAC, Berkeley se preguntó qué partes del pensamiento se podían convertir en operaciones de una máquina.
 
 </div>
 <figure>
@@ -70,28 +126,82 @@ Berkeley presentó computadoras como ENIAC al público y se preguntó qué podr�
 </div>
 
 <!--
-El libro describe máquinas de cálculo y reflexiona sobre el alcance social de la computación. La expresión «cerebros gigantes» recupera el lenguaje de la época. La publicación antecede al proyecto de Dartmouth.
+El libro es de 1949, un año antes del artículo de Turing y seis años antes de la propuesta para Dartmouth. Berkeley usa «cerebro mecánico» para hablar de máquinas que manejan información y controlan automáticamente la secuencia de sus operaciones. Retoma la diferencia con Drozhzhin: el faro cumple una tarea fija. Berkeley centra su explicación en cómo se representan los datos y se organizan las instrucciones.
 Fuente y cubierta digitalizada: https://www.gutenberg.org/ebooks/68991
 -->
 
 ---
 ---
 
-# Más de siete décadas de IA
+# ¿Qué llamaba pensar Berkeley?
+
+<blockquote class="history-quote">«Examinar un resultado y elegir».</blockquote>
+<p class="source-line">Edmund C. Berkeley, cap. 1, p. 7 (1949, traducción propia)</p>
+
+<div class="columns">
+<section>
+<h2>Una elección por reglas</h2>
+<p>En el capítulo 3, Berkeley diseña a Simon. Una cinta perforada le indica qué operación ejecutar. Puede comparar valores y elegir entre dos resultados según una condición.</p>
+</section>
+<section>
+<h2>El límite en 1949</h2>
+<p>Berkeley decía que las máquinas de su época podían seguir reglas y consultar datos. Aún quedaba por resolver cómo interpretar situaciones complejas.</p>
+</section>
+</div>
+
+<!--
+El original de la cita es «Look at a result, and make a choice». En las pp. 7–8 Berkeley separa las operaciones que las máquinas ya realizaban (recordar números, consultar tablas, elegir) de capacidades pendientes, como interpretar situaciones complejas e intuir. «Aprender» aparece también en esa lista, en el sentido de recibir lo que se les indica.
+Simon es el diseño didáctico del cap. 3, pp. 22–40. Trabaja con valores de 0 a 3 y usa relés. Para mostrar qué significa elegir según una condición, usa el ejemplo del libro: selecciona 2 si 2 es mayor que 0 y, en caso contrario, 3. En el cap. 9, Berkeley pasa de la aritmética a la lógica con la calculadora Kalin–Burkhart, que comprueba casos contra un conjunto de reglas.
+Fuente primaria, pp. 7–8: https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#Page_7
+Fuentes primarias, caps. 3 y 9: https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_3 y https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_9
+-->
+
+---
+class: paper
+---
+
+# Imaginar máquinas que reconocen patrones
+
+<p class="lead">En 1949, Berkeley propuso un «reconocedor automático».</p>
+
+<div class="process">
+<div><b>Captar señales</b><span>Recibir sonidos o imágenes mediante instrumentos.</span></div>
+<div v-click><b>Buscar coincidencias</b><span>Comparar las señales con patrones guardados o buscar regularidades.</span></div>
+<div v-click><b>Responder al reconocer algo</b><span>Por ejemplo, identificar palabras en una grabación para escribirlas.</span></div>
+</div>
+
+<p class="source-line">Giant Brains, cap. 11, pp. 185–188</p>
+
+<!--
+Primer avance: buscar coincidencias. Segundo avance: responder al reconocer un patrón.
+En el capítulo 11, Berkeley imagina un taquígrafo que transcribe voz y un reconocedor más general. En su esquema (fig. 2, p. 187), un programa compara observaciones, cuenta frecuencias y ajusta los instrumentos. Un control activa otro programa cuando la coincidencia resulta suficiente. Berkeley incluso imagina aplicar el sistema a la traducción de voz. Es una propuesta de la época. La relación con la IA actual está en las tareas que plantea y en el reconocimiento de patrones. Su mecanismo se describe en términos de instrumentos, memoria, reglas y programas.
+Pregunta para enlazar con Searle: si una máquina reconoce y transcribe palabras, ¿qué nos permite decir sobre lo que comprende?
+Fuente primaria, cap. 11: https://gutenberg.pglaf.org/cache/epub/68991/pg68991-images.html#CHAPTER_11
+-->
+
+---
+transition: slide-left
+---
+
+# De las máquinas automáticas a la IA
 
 <ol class="timeline">
-<li><strong>1949</strong><b>Berkeley</b><span>Publica <em>Giant Brains</em>.</span></li>
-<li><strong>1950</strong><b>Turing</b><span>Propone el juego de imitación.</span></li>
-<li><strong>1955–56</strong><b>Dartmouth</b><span>La propuesta usa el término. En 1956 se celebra el taller.</span></li>
-<li><strong>1980</strong><b>Searle</b><span>Plantea la habitación china.</span></li>
-<li><strong>1997</strong><b>Deep Blue</b><span>Vence a Kaspárov en ajedrez.</span></li>
-<li><strong>2011</strong><b>Watson</b><span>Gana en <em>Jeopardy!</em></span></li>
-<li><strong>2022</strong><b>ChatGPT</b><span>Sale como vista previa pública.</span></li>
+<li><strong>1935</strong><b>Drozhzhin</b><span>Examina autómatas y fábricas automáticas.</span></li>
+<li><strong>1949</strong><b>Berkeley</b><span>Explora el razonamiento con reglas y el reconocimiento.</span></li>
+<li v-click="1"><strong>1950</strong><b>Turing</b><span>Propone el juego de imitación.</span></li>
+<li v-click="1"><strong>1955–56</strong><b>Dartmouth</b><span>La propuesta usa el término. En 1956 se celebra el taller.</span></li>
+<li v-click="2"><strong>1980</strong><b>Searle</b><span>Plantea la habitación china.</span></li>
+<li v-click="2"><strong>1997</strong><b>Deep Blue</b><span>Vence a Kaspárov en ajedrez.</span></li>
+<li v-click="3"><strong>2011</strong><b>Watson</b><span>Gana en <em>Jeopardy!</em></span></li>
+<li v-click="3"><strong>2022</strong><b>ChatGPT</b><span>Sale como vista previa pública.</span></li>
 </ol>
 
 <!--
-Son hitos seleccionados. Turing plantea «¿Pueden pensar las máquinas?» y reformula la discusión mediante un juego de imitación. McCarthy y sus colegas usaron el término en la propuesta de 1955 para el encuentro de 1956.
+Tres avances: Turing y Dartmouth, Searle y Deep Blue, Watson y ChatGPT.
+Son hitos seleccionados. Drozhzhin es un antecedente en la historia de la automatización. Turing plantea «¿Pueden pensar las máquinas?» y reformula la discusión mediante un juego de imitación. McCarthy y sus colegas usaron el término en la propuesta de 1955 para el encuentro de 1956.
 Fuentes:
+https://lib.herzen.spb.ru/catalog/6041
+https://sheba.spb.ru/za/razumnye-mashiny-1936.htm
 https://www.gutenberg.org/ebooks/68991
 https://academic.oup.com/mind/article/LIX/236/433/986238
 https://ai.dartmouth.edu/founding-and-future-ai
@@ -110,15 +220,16 @@ class: paper
 
 <div class="room-flow" role="group" aria-label="Entra una pregunta en chino, la persona busca la regla que coincide y sale la respuesta en chino">
 <div class="room-edge"><b>Entrada</b><span class="glyph" lang="zh">你好吗？</span><small>¿Cómo estás?</small></div>
-<span class="arrow" aria-hidden="true">→</span>
-<div class="room"><b>Dentro de la habitación</b><p>Una persona que desconoce el chino busca los símbolos en un manual y copia la respuesta indicada.</p></div>
-<span class="arrow" aria-hidden="true">→</span>
-<div class="room-edge"><b>Salida</b><span class="glyph" lang="zh">我很好。</span><small>Estoy bien.</small></div>
+<span v-click="1" class="arrow" aria-hidden="true">→</span>
+<div v-click="1" class="room"><b>Dentro de la habitación</b><p>Una persona que desconoce el chino busca los símbolos en un manual y copia la respuesta indicada.</p></div>
+<span v-click="2" class="arrow" aria-hidden="true">→</span>
+<div v-click="2" class="room-edge"><b>Salida</b><span class="glyph" lang="zh">我很好。</span><small>Estoy bien.</small></div>
 </div>
 
-<p class="takeaway">¿Qué nos dice una respuesta correcta sobre la comprensión?</p>
+<p v-click="3" class="takeaway">¿Qué nos dice una respuesta correcta sobre la comprensión?</p>
 
 <!--
+Muestra la pregunta en chino. Avanza para revelar la habitación, luego la respuesta y por último la pregunta para el público.
 También se conoce como la habitación china. En el experimento, la persona no conoce el chino. Las traducciones del gráfico son para el público. Ejemplo simplificado, creado para ilustrar el mecanismo.
 Pregunta al público si su respuesta cambia al considerar la habitación completa (persona, manual y reglas). Es una objeción discutida en el artículo, no una conclusión cerrada sobre los sistemas actuales.
 Fuente: John R. Searle, Minds, Brains, and Programs (1980): https://doi.org/10.1017/S0140525X00005756
@@ -136,12 +247,13 @@ Fuente: John R. Searle, Minds, Brains, and Programs (1980): https://doi.org/10.1
 </div>
 <div class="process">
 <div><b>Lee la pista</b><span>Identifica qué clase de respuesta pide.</span></div>
-<div><b>Busca evidencia</b><span>Encuentra y compara respuestas candidatas.</span></div>
-<div><b>Estima su confianza</b><span>Decide si vale la pena responder.</span></div>
+<div v-click><b>Busca evidencia</b><span>Encuentra y compara respuestas candidatas.</span></div>
+<div v-click><b>Estima su confianza</b><span>Decide si vale la pena responder.</span></div>
 </div>
 </div>
 
 <!--
+Avanza para mostrar la búsqueda de evidencia y luego la estimación de confianza.
 En Jeopardy!, el concurso presenta pistas y los concursantes formulan la respuesta como pregunta. DeepQA se diseñó para responder preguntas de dominio abierto. La función del sistema en el concurso era específica, aunque las categorías podían ser muy variadas. Deep Blue, otro proyecto de IBM, competía en ajedrez.
 Fuentes: https://research.ibm.com/publications/introduction-to-this-is-watson y https://www.ibm.com/history/watson-jeopardy
 -->
@@ -281,6 +393,7 @@ Recupera las preguntas de la versión original sobre acceso, privacidad, creativ
 -->
 
 ---
+transition: slide-up
 ---
 
 # Construir y estudiar con Codex
@@ -292,14 +405,14 @@ Recupera las preguntas de la versión original sobre acceso, privacidad, creativ
 <h2>Codex escribe el código</h2>
 <p>Convierte los apuntes en una herramienta que hace preguntas, da pistas y permite repasar los errores.</p>
 </section>
-<section>
+<section v-click>
 <h2>La sala practica con un tutor</h2>
 <p>Mientras se escribe el código, un segundo chat guía una respuesta y propone un caso nuevo.</p>
 </section>
 </div>
 
 <!--
-Minutos 0 a 4. El guion completo y los dos prompts están en guia-de-ensayo.md. Abre un chat Construcción con una carpeta que contenga solo demo-codex/fuente.md. Lanza el encargo y pasa al chat Tutoría mientras Codex escribe. Pega los mismos apuntes y usa las respuestas de la sala.
+Minutos 0 a 4. Avanza una vez para revelar el papel del tutor. El guion completo y los dos prompts están en guia-de-ensayo.md. Abre un chat Construcción con una carpeta que contenga solo demo-codex/fuente.md. Lanza el encargo y pasa al chat Tutoría mientras Codex escribe. Pega los mismos apuntes y usa las respuestas de la sala.
 Pregunta de inicio: ¿cómo se relacionan el aprendizaje automático y el profundo? Si hace falta una pista, señala la palabra «rama» en los apuntes. Pide a alguien que explique la relación con sus palabras.
 -->
 
@@ -334,6 +447,8 @@ class: paper
 # Fuentes para seguir explorando
 
 <ul class="reading">
+<li><a href="https://sheba.spb.ru/za/razumnye-mashiny-1936.htm">O. Drozhzhin · <em lang="ru">Разумные машины</em> (edición ampliada, 1936)</a></li>
+<li><a href="https://www.ilo.org/public/libdoc/ilo/P/09608/09608%281934-50%29.pdf">OIT · El segundo plan quinquenal en un informe de 1934</a></li>
 <li><a href="https://www.gutenberg.org/ebooks/68991">Edmund C. Berkeley · <em>Giant Brains, or Machines That Think</em> (1949)</a></li>
 <li><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Alan Turing · <em>Computing Machinery and Intelligence</em> (1950)</a></li>
 <li><a href="https://ai.dartmouth.edu/founding-and-future-ai">Dartmouth · Los orígenes del campo de la IA</a></li>
@@ -348,9 +463,9 @@ class: paper
 class: cover-page closing
 ---
 
-<div class="imprint">InsightBloom</div>
+<img class="rafex-logo closing-logo" src="./assets/images/rafex.png" alt="Rafex · Una idea diferente">
 
-# Si la IA te ahorrara diez minutos hoy, ¿en qué los usarías?
+# Si la IA te ahorrara dos horas hoy, ¿en qué las usarías?
 
 <p class="lead">Piensa en una tarea de esta semana y comparte tu ejemplo.</p>
 
@@ -365,5 +480,5 @@ class: cover-page closing
 </div>
 
 <!--
-Lee la pregunta en voz alta y deja unos segundos para pensar. Si nadie toma la palabra, comparte un ejemplo: «Mientras Codex armaba el repaso, pudimos escuchar cómo alguien explicaba la idea y darle una pista». Invita a una persona a compartir su ejemplo y deja esta diapositiva visible durante la conversación.
+Lee la pregunta en voz alta y deja unos segundos para pensar. Si nadie toma la palabra, comparte un ejemplo: «Si Codex me adelanta el código de un ejercicio, usaría esas dos horas para sentarme con estudiantes y entender dónde se atoran». Invita a una persona a compartir qué tarea delegaría y qué haría con ese tiempo. Deja esta diapositiva visible durante las preguntas.
 -->
