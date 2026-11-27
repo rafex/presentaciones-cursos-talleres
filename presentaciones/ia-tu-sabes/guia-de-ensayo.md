@@ -6,6 +6,25 @@ Guion de ponencia de **40 minutos**, con una demo de diez minutos, seguido de **
 
 [Presentación Slidev](slidev/slides.md)
 
+## Claves visuales para ensayar
+
+El logotipo Rafex aparece como **marca de agua discreta** en las láminas interiores; sirve para identificar la presentación, no como contenido que debas explicar. La portada y el cierre conservan el logotipo completo. Las palabras en **negritas y color de acento** son recordatorios para la exposición: úsalas como anclas y desarrolla la idea con tus propias palabras.
+
+| Tramo visual | Palabra o secuencia para recordar | Idea que debes desarrollar |
+| --- | --- | --- |
+| Reto de programación | **saber resolver** | Distinguir obtener una respuesta de entender el problema y poder adaptarse. |
+| Drozhzhin | **autómatas → tarea** | Pasar de imitar movimientos a cumplir una tarea concreta, como encender un faro. |
+| Automatización soviética | **desempleo → liberar tiempo** | Presentar la postura de Drozhzhin y preguntar quién recibe el tiempo que ahorra una máquina. |
+| Berkeley y Simon | **elección por reglas → situaciones complejas** | En 1949 ya se imaginaban máquinas que comparan, siguen instrucciones y eligen; la interpretación amplia seguía abierta. |
+| Reconocedor de voz | **captar → buscar → responder** | Señales, patrones y una acción cuando aparece una coincidencia. |
+| Caja china | **entrada → manual → salida** | Una respuesta apropiada no resuelve por sí sola la pregunta de si hubo comprensión. |
+| Watson | **lee → busca evidencia → estima confianza** | Mostrar un sistema potente para una tarea delimitada y la importancia de medir su resultado. |
+| Cambio de oficios | **marcación directa / alumbrado eléctrico** | Desaparecieron tareas manuales concretas; los servicios continuaron de otra manera. |
+| Puestos y auto | **borrador → verificar → destino** | Delegar partes del trabajo, revisar el resultado y usar el tiempo para aportar valor. |
+| Demo | **Codex construye / tutor acompaña** | Hacer dos tareas en paralelo, probar lo creado en InsightBloom y comprobar lo aprendido. |
+
+En la cronología aparecen los años junto con el tiempo transcurrido hasta 2026. Úsala para que el público compare la distancia entre 1935, 1949 y los hitos posteriores; no la leas como una lista completa de toda la historia de la IA.
+
 ## Apertura · 10:30 a 10:33
 
 **Portada y anécdota de la UV.** «Gracias por recibirme en la Universidad Tecnológica de Xicotepec de Juárez. Les quiero contar de un reto de programación que me hizo pensar en qué significa saber resolver un problema». Cuenta el reto con los detalles que recuerdes. Luego pregunta «¿En qué año creen que alguien escribió un libro sobre máquinas que piensan?». Toma un par de respuestas y pasa a la historia.
